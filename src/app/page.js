@@ -17,7 +17,7 @@ export default async function Home() {
         Welcome to My Store
       </h1>
 
-      <div className="mb-6 p-5 bg-gray-900 rounded-xl border border-gray-700">
+      <div className="text-blue-400 font-bold mb-6 p-5 bg-gray-900 rounded-xl border border-gray-700">
         Total Products:{" "}
         <span className="text-blue-400 font-bold">
           {products.length}
